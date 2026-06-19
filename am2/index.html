@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amit Khatana | Java Developer & Software Engineer</title>
+<meta name="description" content="Amit Khatana — Software Developer and Java Developer Aspirant. BCA student at University of Rajasthan specializing in Java, DSA, and Web Development." />
+
+<!-- Preconnect for performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">AK</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <div class="loader-pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- ============ CURSOR GLOW ============ -->
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ============ 3D CANVAS BACKGROUND ============ -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ============ NAVBAR ============ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">AK<span class="dot">.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta magnetic">Let's Talk</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-reveal>SOFTWARE DEVELOPER &middot; JAVA DEVELOPER ASPIRANT</p>
+    <h1 class="hero-title" data-reveal>
+      <span class="title-line">Amit</span>
+      <span class="title-line title-accent">Khatana</span>
+    </h1>
+    <div class="hero-typing" data-reveal>
+      <span class="typing-prefix">I build with&nbsp;</span><span id="typedText" class="typing-text"></span><span class="typing-cursor">|</span>
+    </div>
+    <p class="hero-sub" data-reveal>Software Developer &middot; Java Developer &middot; Problem Solver</p>
+    <div class="hero-actions" data-reveal>
+      <a href="#projects" class="btn btn-primary magnetic"><span>View Projects</span></a>
+      <a href="#" class="btn btn-ghost magnetic" id="resumeBtn"><span>Download Resume</span></a>
+      <a href="#contact" class="btn btn-outline magnetic"><span>Contact Me</span></a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">01 / About</span>
+      <h2 class="section-title">The developer<br/>behind the code</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card-3d" data-reveal data-tilt>
+        <div class="card-glass">
+          <div class="profile-ring">
+            <div class="profile-initials">AK</div>
+          </div>
+          <h3>Amit Khatana</h3>
+          <p class="profile-role">Java Developer Aspirant</p>
+          <div class="profile-stats">
+            <div class="stat">
+              <span class="stat-num" data-count="2">0</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="7">0</span>
+              <span class="stat-label">Core Skills</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text-block" data-reveal>
+        <p class="about-lead">I'm a <strong>BCA student</strong> at the <strong>University of Rajasthan</strong>, passionate about Java development, data structures, and building software that actually works well.</p>
+        <p>My objective is simple: begin a career as a Java Developer where I can apply my programming skills, learn from experienced professionals, and contribute to building efficient, reliable applications. I enjoy untangling problems through code &mdash; whether that's a console-based system or a fully interactive game.</p>
+
+        <div class="floating-tags">
+          <span class="float-tag" style="--d:0">Java</span>
+          <span class="float-tag" style="--d:1">OOP</span>
+          <span class="float-tag" style="--d:2">DSA</span>
+          <span class="float-tag" style="--d:3">MySQL</span>
+          <span class="float-tag" style="--d:4">Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">02 / Skills</span>
+      <h2 class="section-title">Tools of the trade</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-code"></i>Programming Languages</h4>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>Java</span><span>90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-web"></i>Web Technologies</h4>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>HTML5</span><span>85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>CSS3</span><span>80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-db"></i>Database</h4>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span>MySQL</span><span>78%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-tool"></i>Tools</h4>
+        <div class="skill-tags-static">
+          <span>Git</span><span>GitHub</span><span>VS Code</span><span>IntelliJ IDEA</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-brain"></i>Core Concepts</h4>
+        <div class="skill-tags-static">
+          <span>OOP</span><span>Data Structures</span><span>Algorithms</span><span>Problem Solving</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-ai"></i>AI Tools</h4>
+        <div class="skill-tags-static">
+          <span>ChatGPT</span><span>GitHub Copilot</span><span>Google Gemini</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-tilt data-reveal>
+        <div class="skill-card-glow"></div>
+        <h4 class="skill-cat-title"><i class="icon-people"></i>Soft Skills</h4>
+        <div class="skill-tags-static">
+          <span>Communication</span><span>Team Collaboration</span><span>Analytical Thinking</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">03 / Projects</span>
+      <h2 class="section-title">Things I've built</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Library Management System -->
+      <article class="project-card" data-tilt data-reveal>
+        <div class="project-mockup">
+          <div class="mockup-window">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-body lib-mockup">
+              <div class="lib-line lib-title">&gt; Library_Management_System.java</div>
+              <div class="lib-line">[1] Add Book</div>
+              <div class="lib-line">[2] Search Book <span class="lib-cursor-blink">_</span></div>
+              <div class="lib-line">[3] Issue Book</div>
+              <div class="lib-line">[4] Return Book</div>
+              <div class="lib-row">
+                <div class="lib-book"></div><div class="lib-book"></div><div class="lib-book"></div><div class="lib-book"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Library Management System</h3>
+          <p>A console-based system managing complete library operations, built with Core Java and OOP principles.</p>
+          <ul class="project-features">
+            <li>Add, update & search books</li>
+            <li>Issue and return tracking</li>
+            <li>Exception handling</li>
+            <li>Modular architecture</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span><span>OOP</span><span>Collections Framework</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pac-Man Game -->
+      <article class="project-card" data-tilt data-reveal>
+        <div class="project-mockup">
+          <div class="mockup-window">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-body pacman-mockup">
+              <div class="pac-score">SCORE: <span id="pacScore">0</span></div>
+              <div class="pac-grid" id="pacGrid"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Pac-Man Game</h3>
+          <p>A 2D Pac-Man clone featuring real-time movement, scoring, and collision detection in Java.</p>
+          <ul class="project-features">
+            <li>Player movement system</li>
+            <li>Score tracking</li>
+            <li>Collision detection</li>
+            <li>Optimized performance</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span><span>OOP</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">04 / Education</span>
+      <h2 class="section-title">Academic timeline</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-node"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2023 &mdash; 2026</span>
+          <h3>Bachelor of Computer Application</h3>
+          <p>University of Rajasthan</p>
+          <p class="timeline-desc">Building a foundation in programming, data structures, databases, and software engineering principles.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">05 / Contact</span>
+      <h2 class="section-title">Let's build<br/>something together</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal>
+        <a href="tel:9413151190" class="contact-item magnetic">
+          <span class="contact-icon"><i class="icon-phone"></i></span>
+          <div><span class="contact-label">Phone</span><span class="contact-val">9413151190</span></div>
+        </a>
+        <a href="mailto:amitkhatana4198@gmail.com" class="contact-item magnetic">
+          <span class="contact-icon"><i class="icon-mail"></i></span>
+          <div><span class="contact-label">Email</span><span class="contact-val">amitkhatana4198@gmail.com</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/amit-khatana" target="_blank" rel="noopener" class="contact-item magnetic">
+          <span class="contact-icon"><i class="icon-linkedin"></i></span>
+          <div><span class="contact-label">LinkedIn</span><span class="contact-val">/in/amit-khatana</span></div>
+        </a>
+
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/amit-khatana" target="_blank" rel="noopener" class="social-icon magnetic" aria-label="LinkedIn"><i class="icon-linkedin"></i></a>
+          <a href="mailto:amitkhatana4198@gmail.com" class="social-icon magnetic" aria-label="Email"><i class="icon-mail"></i></a>
+          <a href="tel:9413151190" class="social-icon magnetic" aria-label="Phone"><i class="icon-phone"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form card-glass" id="contactForm" data-reveal>
+        <div class="form-group">
+          <input type="text" id="fname" required />
+          <label for="fname">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="femail" required />
+          <label for="femail">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="fmsg" rows="4" required></textarea>
+          <label for="fmsg">Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary magnetic" style="width:100%;">
+          <span>Send Message</span>
+        </button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Amit Khatana &middot; Crafted with Java-grade precision</p>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/three-bg.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
