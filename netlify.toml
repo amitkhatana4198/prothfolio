@@ -1,0 +1,3 @@
+[build]
+  publish = "am2"
+  command  = ""
